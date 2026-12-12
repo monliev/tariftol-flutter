@@ -46,3 +46,22 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Signing keys, secrets & local config
+*.keystore
+*.jks
+keystore.properties
+admob.properties
+*.pem
+*.p12
+.env
+.env.*
+*.apk
+*.aab
+*.idsig
+.flutter-plugins
+android/local.properties
+android/.gradle/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
